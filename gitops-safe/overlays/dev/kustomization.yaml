@@ -3,7 +3,7 @@ kind: Kustomization
 
 metadata:
   name: humor-game-dev
-  namespace: humor-game
+  namespace: humor-game2
 
 # This is a MONITORING-ONLY setup - it won't modify your working app
 # It just tracks what's different between Git and your cluster
@@ -13,11 +13,11 @@ resources:
 - ../../base
 
 # Common labels for tracking
-commonLabels:
-  app.kubernetes.io/name: humor-game
-  app.kubernetes.io/instance: dev
-  app.kubernetes.io/part-of: gitops-demo
-  app.kubernetes.io/managed-by: argocd
+# commonLabels:
+#   app.kubernetes.io/name: humor-game2
+#   app.kubernetes.io/instance: dev
+#   app.kubernetes.io/part-of: gitops-demo
+#   app.kubernetes.io/managed-by: argocd
 
 # Common annotations for tracking
 commonAnnotations:
